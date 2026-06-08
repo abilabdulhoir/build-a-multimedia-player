@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pusat Multimedia Nusantara</title>
+  <style>
+    :root {
+      --warna-utama: #b81d24; /* Merah Indonesia */
+      --warna-latar: #f4f4f6;
+      --warna-kartu: #ffffff;
+      --teks-gelap: #212529;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background-color: var(--warna-latar);
+      color: var(--teks-gelap);
+      margin: 0;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    h1 {
+      color: var(--warna-utama);
+      border-bottom: 4px solid var(--warna-utama);
+      padding-bottom: 10px;
+      margin-bottom: 30px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-size: 2rem;
+      text-align: center;
+    }
+
+    section {
+      background-color: var(--warna-kartu);
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+      padding: 25px;
+      margin-bottom: 25px;
+      width: 100%;
+      max-width: 650px;
+      box-sizing: border-box;
+      transition: transform 0.2s;
+    }
+
+    section:hover {
+      transform: translateY(-2px);
+    }
+
+    h2 {
+      color: var(--teks-gelap);
+      font-size: 1.4rem;
+      margin-top: 0;
+      margin-bottom: 20px;
+      border-left: 5px solid var(--warna-utama);
+      padding-left: 10px;
+    }
+
+    audio {
+      width: 100%;
+      margin-top: 10px;
+    }
+
+    video {
+      width: 100%;
+      max-width: 600px;
+      height: auto;
+      border-radius: 8px;
+      background-color: #000;
+    }
+
+    .transkrip-teks {
+      line-height: 1.7;
+      color: #495057;
+      font-size: 1.05rem;
+      text-align: justify;
+      background-color: #f8f9fa;
+      padding: 15px;
+      border-radius: 6px;
+      border-right: 3px solid var(--warna-utama);
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Pusat Multimedia Nusantara</h1>
+
+  <section>
+    <h2>Lagu: Berlayar Jauh (Sailing Away)</h2>
+    <audio controls aria-label="Pemutar audio untuk lagu Berlayar Jauh">
+      <source src="https://cdn.freecodecamp.org/curriculum/js-music-player/sailing-away.mp3" type="audio/mpeg">
+    </audio>
+  </section>
+
+  <section>
+    <h2>Video Edukasi: Mengenal Fungsi Map JavaScript</h2>
+    <video controls width="600" aria-label="Video tutorial interaktif mengenai fungsi map pada JavaScript">
+      <source src="https://cdn.freecodecamp.org/curriculum/labs/what-is-the-map-method-and-how-does-it-work.mp4" type="video/mp4">
+      <track src="https://cdn.freecodecamp.org/curriculum/labs/what-is-the-map-method-and-how-does-it-work.vtt" kind="subtitles" srclang="en" label="English">
+    </video>
+  </section>
+
+  <section>
+    <h2>Transkrip Video</h2>
+    <p class="transkrip-teks">
+      Metode map() pada JavaScript digunakan untuk membuat array baru yang diisi dengan hasil pemanggilan fungsi yang disediakan untuk setiap elemen dalam array yang memanggilnya. Metode ini sangat berguna ketika kita ingin mengubah data di dalam array tanpa mengubah struktur asli dari array tersebut (bersifat immutable). Map akan mengeksekusi fungsi satu kali untuk setiap elemen yang ada sesuai urutan indeksnya.
+    </p>
+  </section>
+
+</body>
+</html>
